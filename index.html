@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>TechTipsBD - Home</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/9.23.0/firebase-app.js";
+    import { getAnalytics } from "https://www.gstatic.com/firebasejs/9.23.0/firebase-analytics.js";
+    const firebaseConfig = 
+const firebaseConfig = {
+  apiKey: "AIzaSyCNxKR1xdh2Cxqi058H3tshX-dTnHlVNUc",
+  authDomain: "teach-tips-bd-f7fe2.firebaseapp.com",
+  projectId: "teach-tips-bd-f7fe2",
+  storageBucket: "teach-tips-bd-f7fe2.firebasestorage.app",
+  messagingSenderId: "237713771413",
+  appId: "1:237713771413:web:33b7e6149d472eb4cd849c",
+  measurementId: "G-7K49H9ZGS9"
+};
+;
+    const app = initializeApp(firebaseConfig);
+    const analytics = getAnalytics(app);
+  </script>
+</head>
+<body>
+  <header>
+    <h1>TechTipsBD</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+  <div class="container">
+    <h2>Welcome to TechTipsBD</h2>
+    <p>TechTipsBD একটি Firebase + GitHub Pages ভিত্তিক ওয়েবসাইট যেখানে ইউজার লগইন, ভিডিও/পোস্ট আপলোড এবং ড্যাশবোর্ড ফিচার আছে।</p>
+  </div>
+  <footer><p>&copy; 2025 TechTipsBD</p></footer>
+</body>
+</html>
